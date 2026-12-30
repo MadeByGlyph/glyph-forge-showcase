@@ -26,3 +26,17 @@ For a custom part, combine boxes, cylinders and spheres. For example, add a cyli
 With Ollama running locally, you can draft a change in plain language, such as “Make the case 120 mm wide and give it five vents.” Inspect the result in the preview or choose **Undo draft** to restore the previous dimensions.
 
 **Export parts** saves each part separately in STEP, STL, OBJ and 3MF. The editable design JSON lets you reopen that revision and adjust the dimensions for the next print.
+
+## Create from a prompt or photo
+
+### December 30, 2026
+
+**Create new** turns a description into CAD features you can edit individually. In this example, Forge added a cylinder and cut a hole through its center. The washer measures 40 mm across and 6 mm high. Expanding either feature reveals its dimensions, position and rotation.
+
+![A washer in GLYPH Forge with the local prompt, editable operations and measured dimensions](screenshots/freeform.png)
+
+**Search & build** looks up a subject on Wikipedia and builds a model from the first suitable Wikimedia Commons photo. **Browse photos** lets you inspect the source and choose a different reference. **Add photo** starts from an image on your computer.
+
+Use a front-facing portrait for a bust, a clear silhouette for a freestanding sculpture, or a photo for a flat-backed relief. Forge estimates depth on the PC and fills in hidden surfaces. A single photo leaves the back and sides approximate.
+
+In the first end-to-end web test, Forge exported a 120 mm bust. Reopening the STL, OBJ and 3MF files confirmed that each contained one closed solid at the requested height. The physical print is untested.
